@@ -1,4 +1,4 @@
-const CACHE = 'dbt-skill-finder-v2.1.0';
+const CACHE = 'dbt-skill-finder-v2.1.1';
 const base = new URL('./', self.location.href);
 const home = base.href;
 // Every flashcard image, so all cards work offline. Installation finishes only when all files are saved.
